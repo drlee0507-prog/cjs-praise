@@ -735,5 +735,6 @@ window.SONGS = [
 {"id": "IzzZWVrsbk8", "date": "2026-11-26", "time": "06:04", "note": "", "verse": "로마서 6:1-14", "title": "오소서 진리의 성령님 + 나는 주를 섬기는 것에 후회가 없습니다 + 주님 말씀하시면 - 피아워십", "channel": "F.I.A"},
 {"id": "bRb2LcfxXug", "date": "2026-11-27", "time": "06:00", "note": "시 33:13 여호와께서 하늘에서 감찰하사 모든 인생을 보심이여", "verse": "시편 33:1-22", "title": "항해자 | 로마연합교회 주일예배 찬양", "channel": "Rome Korean Church로마연합교회"},
 {"id": "95vtJk3nEOQ", "date": "2026-11-30", "time": "06:00", "note": "눅 10:36-37 가서 너도 이와 같이 하라", "verse": "누가복음 10:25-37", "title": "비 준비하시니 Psalm 147 ((Live from California) - 심형진 | Stonegate Music", "channel": "Stonegate Music 스톤게이트 뮤직"},
-{"id": "sxmvTLUd--U", "date": "2026-12-01", "time": "06:00", "note": "롬 12:13 성도들의 쓸 것을 공급하며 손 대접하기를 힘쓰라", "verse": "로마서 12:3-13", "title": "나의 백성이 Heal Our Land | 제이어스 J-US | Live Worship [The Beginning]", "channel": "J-US Ministry"}
+{"id": "sxmvTLUd--U", "date": "2026-12-01", "time": "06:00", "note": "롬 12:13 성도들의 쓸 것을 공급하며 손 대접하기를 힘쓰라", "verse": "로마서 12:3-13", "title": "나의 백성이 Heal Our Land | 제이어스 J-US | Live Worship [The Beginning]", "channel": "J-US Ministry"},
+{"id": "8PEKtpFsWiI", "date": "2026-12-02", "time": "06:00", "note": "골 1:13 그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니", "verse": "골로새서 1:9-23", "title": "", "channel": ""}
 ];

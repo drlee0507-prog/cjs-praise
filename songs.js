@@ -736,5 +736,6 @@ window.SONGS = [
 {"id": "bRb2LcfxXug", "date": "2026-11-27", "time": "06:00", "note": "시 33:13 여호와께서 하늘에서 감찰하사 모든 인생을 보심이여", "verse": "시편 33:1-22", "title": "항해자 | 로마연합교회 주일예배 찬양", "channel": "Rome Korean Church로마연합교회"},
 {"id": "95vtJk3nEOQ", "date": "2026-11-30", "time": "06:00", "note": "눅 10:36-37 가서 너도 이와 같이 하라", "verse": "누가복음 10:25-37", "title": "비 준비하시니 Psalm 147 ((Live from California) - 심형진 | Stonegate Music", "channel": "Stonegate Music 스톤게이트 뮤직"},
 {"id": "sxmvTLUd--U", "date": "2026-12-01", "time": "06:00", "note": "롬 12:13 성도들의 쓸 것을 공급하며 손 대접하기를 힘쓰라", "verse": "로마서 12:3-13", "title": "나의 백성이 Heal Our Land | 제이어스 J-US | Live Worship [The Beginning]", "channel": "J-US Ministry"},
-{"id": "8PEKtpFsWiI", "date": "2026-12-02", "time": "06:00", "note": "골 1:13 그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니", "verse": "골로새서 1:9-23", "title": "주가 일하시네 God's at Work | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"}
+{"id": "8PEKtpFsWiI", "date": "2026-12-02", "time": "06:00", "note": "골 1:13 그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니", "verse": "골로새서 1:9-23", "title": "주가 일하시네 God's at Work | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"},
+{"id": "gdQfX3YZwPg", "date": "2026-12-03", "time": "06:00", "note": "히 10:17 또 저희 죄와 저희 불법을 내가 다시 기억지 아니하리라 하셨으니", "verse": "히브리서 10:5-18", "title": "", "channel": ""}
 ];

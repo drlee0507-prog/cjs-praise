@@ -737,5 +737,6 @@ window.SONGS = [
 {"id": "95vtJk3nEOQ", "date": "2026-11-30", "time": "06:00", "note": "눅 10:36-37 가서 너도 이와 같이 하라", "verse": "누가복음 10:25-37", "title": "비 준비하시니 Psalm 147 ((Live from California) - 심형진 | Stonegate Music", "channel": "Stonegate Music 스톤게이트 뮤직"},
 {"id": "sxmvTLUd--U", "date": "2026-12-01", "time": "06:00", "note": "롬 12:13 성도들의 쓸 것을 공급하며 손 대접하기를 힘쓰라", "verse": "로마서 12:3-13", "title": "나의 백성이 Heal Our Land | 제이어스 J-US | Live Worship [The Beginning]", "channel": "J-US Ministry"},
 {"id": "8PEKtpFsWiI", "date": "2026-12-02", "time": "06:00", "note": "골 1:13 그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니", "verse": "골로새서 1:9-23", "title": "주가 일하시네 God's at Work | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"},
-{"id": "gdQfX3YZwPg", "date": "2026-12-03", "time": "06:00", "note": "히 10:17 또 저희 죄와 저희 불법을 내가 다시 기억지 아니하리라 하셨으니", "verse": "히브리서 10:5-18", "title": "주님의 시간에 - 마커스워십 | 소진영 인도 | In His time", "channel": "MARKERS WORSHIP"}
+{"id": "gdQfX3YZwPg", "date": "2026-12-03", "time": "06:00", "note": "히 10:17 또 저희 죄와 저희 불법을 내가 다시 기억지 아니하리라 하셨으니", "verse": "히브리서 10:5-18", "title": "주님의 시간에 - 마커스워십 | 소진영 인도 | In His time", "channel": "MARKERS WORSHIP"},
+{"id": "nX0ifbtTNXs", "date": "2026-12-04", "time": "06:00", "note": "롬 10:9 네가 만일 네 입으로 예수를 주로 시인하며 또 하나님께서 그를 죽은 자 가운데서 살리신 것을 네 마음에 믿으면 구원을 얻으리니", "verse": "로마서 10:1-15", "title": "", "channel": ""}
 ];

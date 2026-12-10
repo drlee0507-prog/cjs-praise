@@ -742,5 +742,5 @@ window.SONGS = [
 {"id": "sk_ACKNjq_o", "date": "2026-12-07", "time": "06:00", "note": "갈 6:4 각각 자기의 일을 살피라 그리하면 자랑할 것이 자기에게만 있고 남에게는 있지 아니하리니", "verse": "갈라디아서 6:1-10", "title": "그 사랑 (피아버전) / THE LOVE (FIA.ver) - 피아워십", "channel": "F.I.A"},
 {"id": "EA_5SiBPbEQ", "date": "2026-12-08", "time": "06:00", "note": "요 15:12 내 계명은 곧 내가 너희를 사랑한 것 같이 너희도 서로 사랑하라 하는 이것이니라", "verse": "요한복음 15:12", "title": "갈보리 산 위에 | 만왕의 왕 내 주께서  | 2026 Isaiah6tyOne Conference | Solus Christus: 예수 그리스도", "channel": "아이자야씩스티원 Isaiah6tyOne"},
 {"id": "pM4RC2GSdXU", "date": "2026-12-09", "time": "06:00", "note": "요 4:24 하나님은 영이시니 예배하는 자가 신령과 진정으로 예배할지니라", "verse": "요한복음 4:7-26", "title": "나의 안에 거하라 by 호산나싱어즈", "channel": "Beecompany 비컴퍼니"},
-{"id": "b6o-bsGW5eU", "date": "2026-12-10", "time": "06:00", "note": "눅 22:27 그러나 나는 섬기는 자로 너희 중에 있노라", "verse": "누가복음 22:24-34", "title": "", "channel": ""}
+{"id": "b6o-bsGW5eU", "date": "2026-12-10", "time": "06:00", "note": "눅 22:27 그러나 나는 섬기는 자로 너희 중에 있노라", "verse": "누가복음 22:24-34", "title": "이 땅 위에 오신 Hail To The King / All Hail King Jesus", "channel": "예수전도단 화요모임 YWAM Worship Korea"}
 ];

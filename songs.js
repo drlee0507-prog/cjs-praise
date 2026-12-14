@@ -743,5 +743,5 @@ window.SONGS = [
 {"id": "EA_5SiBPbEQ", "date": "2026-12-08", "time": "06:00", "note": "요 15:12 내 계명은 곧 내가 너희를 사랑한 것 같이 너희도 서로 사랑하라 하는 이것이니라", "verse": "요한복음 15:12", "title": "갈보리 산 위에 | 만왕의 왕 내 주께서  | 2026 Isaiah6tyOne Conference | Solus Christus: 예수 그리스도", "channel": "아이자야씩스티원 Isaiah6tyOne"},
 {"id": "pM4RC2GSdXU", "date": "2026-12-09", "time": "06:00", "note": "요 4:24 하나님은 영이시니 예배하는 자가 신령과 진정으로 예배할지니라", "verse": "요한복음 4:7-26", "title": "나의 안에 거하라 by 호산나싱어즈", "channel": "Beecompany 비컴퍼니"},
 {"id": "b6o-bsGW5eU", "date": "2026-12-10", "time": "06:00", "note": "눅 22:27 그러나 나는 섬기는 자로 너희 중에 있노라", "verse": "누가복음 22:24-34", "title": "이 땅 위에 오신 Hail To The King / All Hail King Jesus", "channel": "예수전도단 화요모임 YWAM Worship Korea"},
-{"id": "3o-ELIYr-SQ", "date": "2026-12-14", "time": "06:00", "note": "신 34:7 모세의 죽을 때 나이 일백 이십세나 그 눈이 흐리지 아니하였고 기력이 쇠하지 아니하였더라", "verse": "신명기 34:1-8", "title": "", "channel": ""}
+{"id": "3o-ELIYr-SQ", "date": "2026-12-14", "time": "06:00", "note": "신 34:7 모세의 죽을 때 나이 일백 이십세나 그 눈이 흐리지 아니하였고 기력이 쇠하지 아니하였더라", "verse": "신명기 34:1-8", "title": "2026년 3월 29일 | 갈보리찬양대 | 찬양의 왕관과 함께(J.M.Martin)", "channel": "영락교회"}
 ];

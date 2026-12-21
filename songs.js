@@ -745,5 +745,9 @@ window.SONGS = [
 {"id": "b6o-bsGW5eU", "date": "2026-12-10", "time": "06:00", "note": "눅 22:27 그러나 나는 섬기는 자로 너희 중에 있노라", "verse": "누가복음 22:24-34", "title": "이 땅 위에 오신 Hail To The King / All Hail King Jesus", "channel": "예수전도단 화요모임 YWAM Worship Korea"},
 {"id": "3o-ELIYr-SQ", "date": "2026-12-11", "time": "06:00", "note": "신 34:7 모세의 죽을 때 나이 일백 이십세나 그 눈이 흐리지 아니하였고 기력이 쇠하지 아니하였더라", "verse": "신명기 34:1-8", "title": "2026년 3월 29일 | 갈보리찬양대 | 찬양의 왕관과 함께(J.M.Martin)", "channel": "영락교회"},
 {"id": "Vdjk2jozY-o", "date": "2026-12-14", "time": "06:00", "note": "딤전 4:6 네가 이것으로 형제를 깨우치면 그리스도 예수의 선한 일꾼이 되어", "verse": "디모데전서 4:6-16", "title": "길을 만드시는 주 Way Maker | 스캇 브래너 & 리바이츠 | 커뮤니티 워십", "channel": "리바이츠 뮤직"},
-{"id": "IwUnoTSSAAs", "date": "2026-12-15", "time": "06:00", "note": "골 2:6-7 그 안에 뿌리를 박으며 세움을 입어 믿음에 굳게 서서 감사함을 넘치게 하라", "verse": "골로새서 2:1-7", "title": "밤이나 낮이나 As I Gaze Upon You Lord | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"}
+{"id": "IwUnoTSSAAs", "date": "2026-12-15", "time": "06:00", "note": "골 2:6-7 그 안에 뿌리를 박으며 세움을 입어 믿음에 굳게 서서 감사함을 넘치게 하라", "verse": "골로새서 2:1-7", "title": "밤이나 낮이나 As I Gaze Upon You Lord | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"},
+{"id": "eiF-bHQmeeI", "date": "2026-12-16", "time": "06:00", "note": "사 52:7 좋은 소식을 가져오며 평화를 공포하며 ... 산을 넘는 발이 어찌 그리 아름다운고", "verse": "이사야 52:1-10", "title": "", "channel": ""},
+{"id": "e0CAnHruDnE", "date": "2026-12-17", "time": "06:00", "note": "대하 7:14 내가 하늘에서 듣고 그 죄를 사하고 그 땅을 고칠지라", "verse": "역대하 7:11-22", "title": "", "channel": ""},
+{"id": "XZDBvb91WM4", "date": "2026-12-18", "time": "06:00", "note": "행 4:12 천하 인간에 구원을 얻을만한 다른 이름을 우리에게 주신 일이 없음이니라", "verse": "사도행전 4:1-12", "title": "", "channel": ""},
+{"id": "kxsP64OCBlU", "date": "2026-12-21", "time": "06:00", "note": "시 126:2 그 때에 우리 입에는 웃음이 가득하고 우리 혀에는 찬양이 찼었도다", "verse": "시편 126:1-6", "title": "", "channel": ""}
 ];

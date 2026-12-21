@@ -749,5 +749,6 @@ window.SONGS = [
 {"id": "eiF-bHQmeeI", "date": "2026-12-16", "time": "06:00", "note": "사 52:7 좋은 소식을 가져오며 평화를 공포하며 ... 산을 넘는 발이 어찌 그리 아름다운고", "verse": "이사야 52:1-10", "title": "내 주의 은혜 강가로 by 김정석", "channel": "Beecompany 비컴퍼니"},
 {"id": "e0CAnHruDnE", "date": "2026-12-17", "time": "06:00", "note": "대하 7:14 내가 하늘에서 듣고 그 죄를 사하고 그 땅을 고칠지라", "verse": "역대하 7:11-22", "title": "[월드비전 x 예람투어 in SEOUL] 주님 큰 영광 받으소서 Jesus Shall Take The Highest Honour | 예람워십", "channel": "YERAM WORSHIP [편곡자 NAM D]"},
 {"id": "XZDBvb91WM4", "date": "2026-12-18", "time": "06:00", "note": "행 4:12 천하 인간에 구원을 얻을만한 다른 이름을 우리에게 주신 일이 없음이니라", "verse": "사도행전 4:1-12", "title": "[12/25/2022] FKCC 성가대 찬양 - 일어나라! 빛을 비추라! (Arise, Arise and Shine!) | Music by Mary McDonald", "channel": "FKCC Media Ministry"},
-{"id": "kxsP64OCBlU", "date": "2026-12-21", "time": "06:00", "note": "시 126:2 그 때에 우리 입에는 웃음이 가득하고 우리 혀에는 찬양이 찼었도다", "verse": "시편 126:1-6", "title": "임마누엘 by 옹기장이", "channel": "Beecompany 비컴퍼니"}
+{"id": "kxsP64OCBlU", "date": "2026-12-21", "time": "06:00", "note": "시 126:2 그 때에 우리 입에는 웃음이 가득하고 우리 혀에는 찬양이 찼었도다", "verse": "시편 126:1-6", "title": "임마누엘 by 옹기장이", "channel": "Beecompany 비컴퍼니"},
+{"id": "CyhekZ7yeWQ", "date": "2026-12-22", "time": "06:43", "note": "시 119:71 고난 당한 것이 내게 유익이라 이로 인하여 내가 주의 율례를 배우게 되었나이다", "verse": "시편 119:65-72", "title": "", "channel": ""}
 ];
